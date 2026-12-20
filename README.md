@@ -11,7 +11,9 @@
 
 <br />
 
-<img src="assets/images/preview.png" alt="Iron Pulse Desktop Preview" width="100%" />
+| Before (2023–2024 Build) | After (Refreshed Showcase) |
+| :---: | :---: |
+| <img src="assets/images/before.png" alt="Iron Pulse Before" width="100%" /> | <img src="assets/images/after.png" alt="Iron Pulse After" width="100%" /> |
 
 </div>
 
