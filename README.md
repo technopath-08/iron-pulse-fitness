@@ -19,7 +19,7 @@
 
 ## Overview
 
-**Iron Pulse** started as my first freelance frontend build during the final year of my graduation (late 2023–2024). I recently revisited the project with AI-assisted iteration to refine the layout hierarchy, mobile responsiveness, and overall visual polish—without adding heavy frameworks or build tooling.
+**Iron Pulse** started as my first freelance frontend build during the final year of my graduation (late 2023–2024). I recently revisited the project with AI-assisted iteration to refine the layout hierarchy, mobile responsiveness, and overall visual polish; without adding heavy frameworks or build tooling.
 
 ## Features
 
