@@ -31,12 +31,8 @@
 - **Mobile-First Navigation** - Smooth responsive behavior across desktop and mobile viewports
 - **Zero-Build Stack** - Lightweight static assets deployed directly on Vercel
 
-## Project Structure
+## Tech Stack
 
-```text
-iron-pulse-fitness/
-├── assets/
-│   └── images/        # Media assets and README preview
-├── css/               # Stylesheets and responsive rules
-├── js/                # Vanilla JS interactions and navigation
-└── index.html         # Main entry point
+* **Markup & Styling:** HTML5, CSS3 (custom layouts, responsive media queries)
+* **Interactivity:** Vanilla JavaScript (zero frameworks or build tooling)
+* **Hosting:** Vercel
