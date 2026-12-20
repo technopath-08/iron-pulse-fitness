@@ -25,11 +25,11 @@
 
 ## Features
 
-- **Class Schedules** — Structured view of studio sessions and timings
-- **Training Programs** — Focused breakdowns of workout tracks and coaching options
-- **Membership Tiers** — Clear pricing and plan comparisons
-- **Mobile-First Navigation** — Smooth responsive behavior across desktop and mobile viewports
-- **Zero-Build Stack** — Lightweight static assets deployed directly on Vercel
+- **Class Schedules** - Structured view of studio sessions and timings
+- **Training Programs** - Focused breakdowns of workout tracks and coaching options
+- **Membership Tiers** - Clear pricing and plan comparisons
+- **Mobile-First Navigation** - Smooth responsive behavior across desktop and mobile viewports
+- **Zero-Build Stack** - Lightweight static assets deployed directly on Vercel
 
 ## Project Structure
 
