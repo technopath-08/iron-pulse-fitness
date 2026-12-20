@@ -13,7 +13,7 @@
 
 | Before (2023–2024 Build) | After (Refreshed Showcase) |
 | :---: | :---: |
-| <img src="assets/images/before1.png" alt="Iron Pulse Before" width="100%" /> | <img src="assets/images/after1.png" alt="Iron Pulse After" width="100%" /> |
+| <img src="assets/images/before1.png" alt="Iron Pulse Before" width="420" /> | <img src="assets/images/after1.png" alt="Iron Pulse After" width="420" /> |
 
 </div>
 
